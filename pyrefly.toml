@@ -1,0 +1,4 @@
+search-path = [
+    "codec_baseline/CoDeC",
+    "."
+]

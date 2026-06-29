@@ -1,0 +1,9 @@
+customtkinter==5.2.2
+jsonschema==4.25.1
+numpy==2.3.4
+pandas==2.3.3
+raiutils==0.4.1
+torch==2.9.0
+tqdm==4.67.1
+z3==0.2.0
+z3_solver==4.13.0.0

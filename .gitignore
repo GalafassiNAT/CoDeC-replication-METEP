@@ -1,0 +1,62 @@
+# ==============================================================================
+# GITIGNORE PARA PROJETO DE PESQUISA EM XAI (CoDeC)
+# ==============================================================================
+
+# --- Ambientes Virtuais e Gerenciadores de Pacotes ---
+.conda/
+.vconstruct/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+# Ignora pastas geradas pelo micromamba/conda locais se criadas na raiz
+miniconda*/
+micromamba*/
+
+# --- Jupyter Notebooks (Arquivos Temporários e Estados) ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+# Ignora os arquivos de exportação automática se você não quiser no git
+# (mas mantém os arquivos .ipynb originais que você criar)
+.jupyter
+
+# --- Arquivos de Cache e Compilação do Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# --- Dados e Resultados Pesados (Crucial para Metodologia de Pesquisa) ---
+# Ignora arquivos brutos baixados locais para não estourar o limite do GitHub
+data/raw/*.csv
+data/raw/*.xlsx
+data/processed/*.csv
+data/processed/*.pkl
+
+# Ignora resultados brutos gerados se forem muito massivos (opcional)
+# results/raw_counterfactuals/
+
+# --- Configurações do Ambiente / IDEs ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- Sistema e Logs ---
+*.log
+logs/
+
+# --- Baseline CoDeC (repositório clonado dos autores) ---
+# O .git aninhado causa problemas de submodule; o vídeo tem 52MB (limite GitHub = 100MB)
+codec_baseline/CoDeC/.git/
+codec_baseline/CoDeC/video/
+
+# --- Binários Pesados Genéricos (não usados neste projeto) ---
+# OBS: Mantemos .dict e .pth no repositório porque são os pesos do modelo
+#      baseline (≤44KB cada) e são necessários para reproduzir o pipeline.
+*.h5
+*.onnx
+*.safetensors
+*.mp4
+

@@ -1,0 +1,2 @@
+¬{ t0.education == t1.education ∧ t0.education_num != t1.education_num }
+¬{ t0.occupation == "Exec_managerial" ∧ t0.hours_per_week <= 35 }

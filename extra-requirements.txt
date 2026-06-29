@@ -1,0 +1,35 @@
+# ==============================================================================
+#  DEPENDÊNCIAS DO PROJETO
+#  Instalar com: pip install -r extra-requirements.txt
+# ==============================================================================
+
+# --- Kernel do Jupyter para rodar os Notebooks no VS Code / Navegador ---
+ipykernel>=6.29.0
+notebook>=7.1.0
+ipywidgets>=8.1.0
+
+# --- Ciência de Dados e Aprendizado de Máquina (Classificadores Base) ---
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+pandas>=2.3.0
+numpy>=2.3.0
+tqdm>=4.67.0
+
+# --- Framework PyTorch (Motor de Inferência do Modelo Blackbox) ---
+torch>=2.9.0
+
+# --- Geradores Base de Contrafactuais (Para a Perturbação Inicial) ---
+dice-ml>=0.11.0
+alibi>=0.9.0
+
+# --- Solucionador Lógico SMT (Projeção do CoDeC) ---
+z3-solver>=4.13.0
+
+# --- Interface Gráfica do CoDeC (gui.py) ---
+customtkinter>=5.2.2
+jsonschema>=4.25.0
+
+# --- Utilitários de Performance e Salvamento ---
+joblib>=1.3.2
+raiutils>=0.4.1

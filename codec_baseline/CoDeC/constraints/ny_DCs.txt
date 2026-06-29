@@ -1,0 +1,3 @@
+¬{ t0.type == t1.type ∧ t0.beds > t1.beds ∧ t0.bath > t1.bath ∧ t0.propertysqft < t1.propertysqft }
+¬{ t0.sublocality == "Manhattan" ∧ t0.beds > 4 }
+¬{ t0.sublocality == "Manhattan" ∧ t0.bath > 4 }
