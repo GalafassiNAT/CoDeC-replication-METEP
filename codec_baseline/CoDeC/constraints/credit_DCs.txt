@@ -1,0 +1,3 @@
+¬{ t1.PAY_AMT1 > t1.BILL_AMT1 ∧ t1.BILL_AMT1 > 0 }
+¬{ t1.PAY_0 >= 2 ∧ t1.BILL_AMT1 > t1.LIMIT_BAL }
+¬{ t1.AGE < 21 ∧ t1.LIMIT_BAL > 200000 }
